@@ -2,14 +2,14 @@
 
 ## 1. Input / Output
 
-| Chức năng                   | Dữ liệu nhập (kiểu)                           | Kết quả in ra khi hợp lệ               | Thông báo trong các bẫy                                                                                                         |
-| --------------------------- | --------------------------------------------- | -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------- | -------------------------------------------------- |
-| 1. Xem lịch hẹn             | Lựa chọn `1` (str)                            | Danh sách `<i>. <HH:MM>                | <VMxxxx>` theo thứ tự khám                                                                                                      | Nếu lịch trống: thông báo không có lịch hẹn |
-| 2. Thêm lịch hẹn            | `code` (str), `time_text` (str)               | `Đã thêm, đứng thứ <k> trong lịch`     | `Lỗi: Mã hẹn phải có dạng VM và 4 chữ số`; `Lỗi: Mã hẹn đã có: <VMxxxx>`; `Lỗi: Giờ khám phải có dạng HH:MM từ 07:00 đến 17:00` |
-| 3. Gọi bệnh nhân tiếp theo  | Lựa chọn `3` (str)                            | `Mời bệnh nhân <VMxxxx> (hẹn <HH:MM>)` | `Lỗi: Không còn lịch hẹn`                                                                                                       |
-| 4. Chọn giải pháp           | `which` (`"1"` hoặc `"2"`, str)               | `Đang dùng giải pháp <1                | 2>` (giữ nguyên lịch và mã đã dùng)                                                                                             | `Lỗi: Giải pháp phải là 1 hoặc 2`           |
-| 5. Đo so sánh hai giải pháp | Lựa chọn `5` (str); `sizes = (100, 200, 400)` | Bảng `n                                | giải pháp 1 (ms)                                                                                                                | giải pháp 2 (ms)`                           | Không dừng chương trình; xử lý gọn nếu lỗi runtime |
-| 6. Thoát                    | Lựa chọn `6` (str)                            | `Tạm biệt!` và kết thúc vòng lặp       | Menu chính sai: `Lựa chọn không hợp lệ, vui lòng nhập số từ 1 đến 6.`                                                           |
+| Chức năng | Dữ liệu nhập (kiểu) | Kết quả in ra khi hợp lệ | Thông báo trong các bẫy |
+| --- | --- | --- | --- |
+| 1. Xem lịch hẹn | Lựa chọn `1` (`str`) | Danh sách `1. 07:45 \| VM1002` theo thứ tự khám | Nếu lịch trống: thông báo không có lịch hẹn |
+| 2. Thêm lịch hẹn | `code` (`str`), `time_text` (`str`) | `Đã thêm, đứng thứ <k> trong lịch` | `Lỗi: Mã hẹn phải có dạng VM và 4 chữ số`; `Lỗi: Mã hẹn đã có: <VMxxxx>`; `Lỗi: Giờ khám phải có dạng HH:MM từ 07:00 đến 17:00` |
+| 3. Gọi bệnh nhân tiếp theo | Lựa chọn `3` (`str`) | `Mời bệnh nhân <VMxxxx> (hẹn <HH:MM>)` | `Lỗi: Không còn lịch hẹn` |
+| 4. Chọn giải pháp | `which` (`"1"` hoặc `"2"`, `str`) | `Đang dùng giải pháp <1\|2>` (giữ nguyên lịch và mã đã dùng) | `Lỗi: Giải pháp phải là 1 hoặc 2` |
+| 5. Đo so sánh hai giải pháp | Lựa chọn `5` (`str`); `sizes = (100, 200, 400)` | Bảng `n \| giải pháp 1 (ms) \| giải pháp 2 (ms)` | Không dừng chương trình; xử lý gọn nếu lỗi runtime |
+| 6. Thoát | Lựa chọn `6` (`str`) | `Tạm biệt!` và kết thúc vòng lặp | Menu chính sai: `Lựa chọn không hợp lệ, vui lòng nhập số từ 1 đến 6.` |
 
 ## 2. Luồng chương trình
 
